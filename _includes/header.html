@@ -1,0 +1,9 @@
+  <header class="topbar">
+    <nav class="shell tab-nav" aria-label="Explore the site">
+      <a class="tab-button" href="/"{% if page.section == "home" %} aria-current="page"{% endif %}>Home</a>
+      <a class="tab-button" href="/media-kit/"{% if page.section == "media-kit" %} aria-current="page"{% endif %}>Media kit</a>
+      <a class="tab-button" href="/eats/"{% if page.section == "eats" %} aria-current="page"{% endif %}>Kid-Friendly Eats</a>
+      <a class="tab-button" href="/travel/"{% if page.section == "travel" %} aria-current="page"{% endif %}>Travel</a>
+      <a class="tab-button" href="/recipes/"{% if page.section == "recipes" %} aria-current="page"{% endif %}>Recipes</a>
+    </nav>
+  </header>

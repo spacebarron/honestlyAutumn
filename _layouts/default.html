@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Mom hacks, easy activities, DIY holiday ideas, family travel tips, and product recommendations from HonestlyAutumn." />
+  <link rel="icon" href="data:," />
+  <title>{% if page.title %}{{ page.title }} | {% endif %}HonestlyAutumn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  {% if page.leaflet %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />{% endif %}
+  {% if page.legacy_redirects %}<script>
+    /* Old one-page links like /#media-kit now open the section's own page. */
+    (function () {
+      var id = window.location.hash.slice(1);
+      var pages = { 'media-kit': '/media-kit/', 'eats': '/eats/', 'travel': '/travel/', 'recipes': '/recipes/' };
+      if (pages[id]) window.location.replace(pages[id]);
+      else if (/^area-/.test(id)) window.location.replace('/eats/#' + id);
+    }());
+  </script>{% endif %}
+  </head>
+<body>
+{% include header.html %}
+  <main>
+{{ content }}
+  </main>
+
+{% include footer.html %}
+  <script src="/assets/js/main.js"></script>
+  {% if page.leaflet %}<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/assets/js/eats-map.js"></script>{% endif %}
+</body>
+</html>

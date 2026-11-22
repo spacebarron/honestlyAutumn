@@ -52,8 +52,8 @@
     .tab-button { position: relative; border: 0; padding: 7px 0; background: transparent; color: var(--muted); font-size: .75rem; font-weight: 700; letter-spacing: .015em; cursor: pointer; }
     .tab-button::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 0; height: 2px; background: var(--coral); transition: right .18s ease; }
     .tab-button:hover, .tab-button:focus-visible { color: var(--ink); outline: none; }
-    .tab-button[aria-selected="true"] { color: var(--ink); }
-    .tab-button[aria-selected="true"]::after { right: 0; }
+    .tab-button[aria-current="page"] { color: var(--ink); }
+    .tab-button[aria-current="page"]::after { right: 0; }
 
     .home-opening { padding: clamp(52px, 8vw, 104px) 0 108px; }
     .home-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(330px, .9fr); gap: clamp(56px, 9vw, 120px); align-items: center; }
@@ -810,7 +810,7 @@
     .contact .button:hover, .contact .button:focus-visible { background: #3E2622; border-color: #3E2622; color: #FAECE6; }
     .recipe .button { color: #9C463C; }
     .tab-button { color: #9C463C; }
-    .tab-button[aria-selected="true"] { color: #84342D; }
+    .tab-button[aria-current="page"] { color: #84342D; }
     .tab-button:hover, .tab-button:focus-visible { color: #84342D; }
     .socials .social-name { color: #9C463C; }
     .socials .social-count { color: #6E2A24; }
@@ -841,7 +841,7 @@
       .contact { background: #84342D; }
       footer { background: #3E2622; }
       .tab-button { color: #D69A8C; }
-      .tab-button[aria-selected="true"], .tab-button:hover, .tab-button:focus-visible { color: #EFC9BC; }
+      .tab-button[aria-current="page"], .tab-button:hover, .tab-button:focus-visible { color: #EFC9BC; }
       .socials .social-name, .media-social span { color: #D69A8C; }
       .socials .social-count { color: #EFC9BC; }
     }
@@ -1001,3 +1001,11 @@
     .area-jump-nav a:hover, .area-jump-nav a:focus-visible { background: #EFC9BC; color: #6E2A24; }
     .spot-photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; margin-bottom: 14px; display: block; background: #ece5dd; }
   
+
+/* Nav items are links to each page now, so they keep the old button look. */
+a.tab-button { display: inline-block; text-align: center; text-decoration: none; }
+.footer-nav a {
+  border: 0; background: transparent; padding: 4px 2px; text-decoration: none;
+  color: #F6DCD2; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+}
+.footer-nav a:hover, .footer-nav a:focus-visible { color: #EFC9BC; outline: none; }

@@ -1,439 +1,639 @@
 # Kid-Friendly Eats, in the order shown on the page. One entry per spot.
-# photo is a file in images/austin/. area_label only when it differs from the area name.
+# photo is the base name of images/austin/<photo>-400.webp and -800.webp; width and height are the 800 version's. area_label only when it differs from the area name.
 areas:
 - id: area-cedar-park
   name: Cedar Park
   spots:
   - name: The Peached Tortilla
     url: https://thepeachedtortilla.com/cedar-park
-    photo: peached-tortilla.jpg
+    photo: peached-tortilla
     note: Asian-Southern fusion with "The Backyard" playscape.
+    width: 800
+    height: 600
   - name: Five Four Restaurant & Drafthouse
     url: https://www.54thstreetrestaurants.com/cedar-park-tx.html
-    photo: five-four.jpg
+    photo: five-four
     note: Cornhole on turf at this gastropub.
+    width: 800
+    height: 600
   - name: La Dosis Coffee
     url: https://ladosiscoffee.com/
-    photo: la-dosi-coffee.jpg
+    photo: la-dosi-coffee
     note: Big bouncy net for kids to jump on.
+    width: 589
+    height: 442
   - name: Mandola's Italian Kitchen
     url: https://mandolas.com/
-    photo: mandolas.jpg
+    photo: mandolas
     note: Italian spot with a playground right by the patio.
+    width: 800
+    height: 600
   - name: The All Good
     url: https://theallgoodbar.com/
-    photo: the-all-good.jpg
+    photo: the-all-good
     note: Bar with a fenced turf yard for kids to play and a burger food truck out back.
+    width: 671
+    height: 503
   - name: The Good Lot
     url: https://www.thegoodlotcp.com/
-    photo: the-good-lot.jpg
+    photo: the-good-lot
     note: Beer garden with food trucks and a kids play area.
+    width: 720
+    height: 540
   - name: Cedar Pork
     url: https://www.cedarpork.com/
-    photo: cedar-pork.jpg
+    photo: cedar-pork
     note: BBQ and tacos at the Brushy Creek Food Park with lots of room for kids to run.
+    width: 752
+    height: 564
 - id: area-leander
   name: Leander
   spots:
   - name: Leander Trucking Company
     url: https://www.google.com/maps/search/?api=1&query=Leander+Trucking+Company%2C+Leander%2C+TX
-    photo: leander-trucking-co.jpg
+    photo: leander-trucking-co
     note: Food truck park on Bagdad with a playground for the kids.
+    width: 800
+    height: 600
   - name: McDonald's (Leander)
     url: https://www.google.com/maps/search/?api=1&query=McDonald%27s+%28Leander%29%2C+Leander%2C+TX
-    photo: mcdonalds-leander.jpg
+    photo: mcdonalds-leander
     note: Indoor PlayPlace with tables right in the play area. Cheap, fast, and perfect when you need an indoor play break.
+    width: 520
+    height: 390
   - name: Nameless Saloon
     url: http://www.namelesssaloon.com/
-    photo: nameless-saloon.jpg
+    photo: nameless-saloon
     note: Pickleball, food trucks, and live music.
+    width: 800
+    height: 600
   - name: The Fieldhouse at the Crossover
     url: https://www.thefieldhousetexas.com/
-    photo: fieldhouse-crossover.jpg
+    photo: fieldhouse-crossover
     note: Playground, pickleball, sand volleyball, and food trucks.
+    width: 565
+    height: 424
 - id: area-round-rock
   name: Round Rock
   spots:
   - name: Kerbey Lane Cafe
     url: https://www.kerbeylanecafe.com/locations/round-rock
-    photo: kerbey-lane.jpg
+    photo: kerbey-lane
     note: Playground right off the patio.
+    width: 800
+    height: 600
   - name: Backporch Social
     url: http://backporchsocial.com/
-    photo: backporch-social.jpg
+    photo: backporch-social
     note: Family-friendly bar with outdoor lawn games and big screens for sports.
+    width: 712
+    height: 534
   - name: Mighty Fine Burgers
     url: http://www.mightyfineburgers.com/round-rock
-    photo: mighty-fine.jpg
+    photo: mighty-fine
     note: Shared patio playground with neighboring restaurants.
+    width: 800
+    height: 600
   - name: Salt Lick BBQ
     url: https://saltlickbbq.com/round-rock/
-    photo: salt-lick-rr.jpg
+    photo: salt-lick-rr
     note: Playground next to Dell Diamond.
+    width: 800
+    height: 600
   - name: Mesa Rosa
     url: http://www.mesarosa.com/
-    photo: mesa-rosa.jpg
+    photo: mesa-rosa
     note: Tex-Mex and a good playground.
+    width: 800
+    height: 600
   - name: Hat Creek Burgers (Round Rock)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-round-rock.jpg
+    photo: hat-creek-round-rock
     note: Kid-friendly burgers with a playground.
+    width: 712
+    height: 534
 - id: area-georgetown
   name: Georgetown
   spots:
   - name: 309 Coffee
     url: http://309.coffee/
-    photo: 309-coffee.jpg
+    photo: 309-coffee
     note: Climbing dome in the backyard.
+    width: 800
+    height: 600
   - name: Family Barn
     url: https://familyplaybarn.com/
-    photo: family-barn.jpg
+    photo: family-barn
     note: Coffee while your kiddos play.
+    width: 800
+    height: 600
   - name: Tasty Trails
     url: https://www.tastytrails.food/
-    photo: south-fork-brew.jpg
+    photo: south-fork-brew
     note: Food truck park with a playground, beer, and a live music stage. Formerly South Fork Fun Food and Brew.
+    width: 800
+    height: 600
   - name: Hat Creek Burgers (Georgetown)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-georgetown.jpg
+    photo: hat-creek-georgetown
     note: Kid-friendly burgers with a playground.
+    width: 800
+    height: 600
 - id: area-liberty-hill
   name: Liberty Hill
   spots:
   - name: Agape BBQ
     url: http://www.agapebbq.com/
-    photo: agape-bbq.jpg
+    photo: agape-bbq
     note: Backyard BBQ with a sandbox, live music, and room to roam.
+    width: 600
+    height: 450
   - name: Dahlia Cafe
     url: https://dahliacafe.com/
-    photo: dahlia-cafe.jpg
+    photo: dahlia-cafe
     note: Homestyle cooking with a big playground and live music.
+    width: 799
+    height: 599
   - name: Liberty Hill Beer Market
     url: http://www.beermarket512.com/
-    photo: liberty-hill-beer-market.jpg
+    photo: liberty-hill-beer-market
     note: Beer garden with Italian fare, a playground, and live music.
+    width: 777
+    height: 583
   - name: Liberty Tavern
     url: https://libertytavern.co/
-    photo: liberty-tavern.jpg
+    photo: liberty-tavern
     note: Chicken fried chicken and fried pickles.
+    width: 607
+    height: 455
   - name: Taqueria Mi Ranchito Jaimes / Thirsty Penguin
     url: https://www.instagram.com/taqueriamrj
-    photo: thirsty-penguin.jpg
+    photo: thirsty-penguin
     note: Taqueria with a playground, outdoor eating area, food truck, and daiquiri drive-thru.
+    width: 800
+    height: 600
   - name: Forrest Coffee
     url: https://forrest.coffee/
-    photo: forrest-coffee.jpg
+    photo: forrest-coffee
     note: Fenced in area with a chalkboard, little tables for kids, and plenty of space to run around.
+    width: 800
+    height: 600
 - id: area-north-austin
   name: North Austin
   spots:
   - name: Churchrow Tejas BBQ
     url: https://churchrowbbq.com/
-    photo: churchrow-tejas.jpg
+    photo: churchrow-tejas
     note: Playground with climbing towers.
+    width: 789
+    height: 592
   - name: The Boat
     url: https://theboatatx.com/
-    photo: the-boat.jpg
+    photo: the-boat
     note: Pirate ship playground on the patio.
+    width: 789
+    height: 592
   - name: Sushi Warriors
     url: https://www.sushiwarriors.com/
-    photo: sushi-warriors.jpg
+    photo: sushi-warriors
     note: Playground with shade sail next to the restaurant.
+    width: 720
+    height: 540
   - name: Austin Beerworks
     url: https://austinbeerworks.com/
-    photo: austin-beerworks.jpg
+    photo: austin-beerworks
     note: Brewery with a kid area, turf mounds, and a food truck.
+    width: 768
+    height: 576
   - name: Garbo's
     url: https://www.garboslobsteratx.com/
-    photo: garbos.jpg
+    photo: garbos
     note: Nautical-themed eatery with a pirate ship playground, known for lobster rolls.
+    width: 624
+    height: 468
   - name: Austin Beerworks Sprinkle Valley
     url: https://austinbeerworks.com/
-    photo: austin-beerworks-sprinkle-valley.jpg
+    photo: austin-beerworks-sprinkle-valley
     note: 64-acre ranch location with a treehouse playground and disc golf.
+    width: 583
+    height: 437
   - name: Central Market
     url: https://www.centralmarket.com/locations/austin-north-lamar
-    photo: central-market-north.jpg
+    photo: central-market-north
     note: Playground by the cafe patio.
+    width: 800
+    height: 600
   - name: Home Slice Pizza
     url: https://homeslicepizza.com/location/north-loop/
-    photo: home-slice-north-loop.jpg
+    photo: home-slice-north-loop
     note: Turf mounds to climb on the patio.
+    width: 800
+    height: 600
   - name: Honest Mary's
     url: https://honestmarys.com
-    photo: honest-marys.jpg
+    photo: honest-marys
     note: Turf mounds play area.
+    width: 800
+    height: 600
   - name: Mama Betty's
     url: https://www.ilovemamabettys.com/
-    photo: mama-bettys.jpg
+    photo: mama-bettys
     note: Tex-Mex with a big outdoor lawn and plenty of room for kids to run.
+    width: 551
+    height: 413
   - name: Phil's Ice House
     url: http://www.philsicehouse.com/
-    photo: phils-ice-house.jpg
+    photo: phils-ice-house
     note: Burgers and shakes with a big playground. The S. Lamar spot shares space with Amy's Ice Creams.
+    width: 636
+    height: 477
   - name: Aviator Pizza
     url: https://www.aviatorpizza.com/
-    photo: aviator-pizza.jpg
+    photo: aviator-pizza
     note: We always have a blast.
+    width: 600
+    height: 450
   - name: Old Gregg Brewing
     url: https://oldgreggbrewingco.com/
-    photo: old-gregg-brewing.jpg
+    photo: old-gregg-brewing
     note: Brewery with an outdoor playground, pizza, and tacos.
+    width: 647
+    height: 485
   - name: Prost Alehouse
     url: https://prostalehouse.com/
-    photo: prost-alehouse.jpg
+    photo: prost-alehouse
     note: German-style alehouse with a playground right out back.
+    width: 800
+    height: 600
   - name: Bouldin Acres (Braker)
     url: https://www.bouldinacres.com/
-    photo: bouldin-acres.jpg
+    photo: bouldin-acres
     note: Kid friendly spot.
+    width: 509
+    height: 382
   - name: Hat Creek Burgers (Domain)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-domain.jpg
+    photo: hat-creek-domain
     note: Our favorite kid-friendly spot in the Domain.
+    width: 708
+    height: 531
   - name: Hat Creek Burgers (Allandale)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-allandale.jpg
+    photo: hat-creek-allandale
     note: Kid-friendly burgers with a playground.
+    width: 707
+    height: 530
   - name: Mandola's Italian Kitchen (Triangle)
     url: https://mandolas.com/
-    photo: mandolas-triangle.jpg
+    photo: mandolas-triangle
     note: Italian with a playground by the patio.
+    width: 800
+    height: 600
 - id: area-nw-austin
   name: NW Austin
   spots:
   - name: Desi Chinese
     url: https://desi-sizzle.vercel.app/
-    photo: desi-chinese.jpg
+    photo: desi-chinese
     note: Indian-Chinese food truck with colorful outdoor picnic tables.
+    width: 636
+    height: 477
   - name: Oz Tap House
     url: https://www.oztaphouse.com/
-    photo: oz-tap-house.jpg
+    photo: oz-tap-house
     note: Kid-friendly spot with an outdoor playground.
+    width: 800
+    height: 600
   - name: Slackers Brewing
     url: https://www.slackersbrewing.com/
-    photo: slackers-brewing.jpg
+    photo: slackers-brewing
     note: A brewery with an inside play area.
+    width: 800
+    height: 600
   - name: Waterloo Ice House
     url: https://www.waterlooicehouse.com/
-    photo: waterloo-ice-house.jpg
+    photo: waterloo-ice-house
     note: Burgers and brews with a playscape.
+    width: 596
+    height: 447
   - name: Rudy's Bar-B-Q (620)
     url: http://rudysbbq.com/location/detail/austin-620-tx
-    photo: rudys-620.jpg
+    photo: rudys-620
     note: BBQ with a wooden castle playground.
+    width: 779
+    height: 584
   - name: Green Mango by Thai Spice
     url: https://greenmangoatx.com/
-    photo: green-mango.jpg
+    photo: green-mango
     note: Rustic wooden playground structures.
+    width: 800
+    height: 600
   - name: Handel's Homemade Ice Cream
     url: https://www.handelsicecream.com/
-    photo: handels-ice-cream.jpg
+    photo: handels-ice-cream
     note: Ice cream shop with a playground.
+    width: 720
+    height: 540
 - id: area-central-austin
   name: Central Austin
   spots:
   - name: Oddwood Brewing
     url: https://www.oddwoodales.com
-    photo: oddwood-brewing.jpg
+    photo: oddwood-brewing
     note: Brewpub with pizza and a shaded toddler play area.
+    width: 800
+    height: 600
   - name: Stargazer
     url: https://www.stargazerbar.com/
-    photo: stargazer.jpg
+    photo: stargazer
     note: Coffee by day, cocktails by night, with a rocket-ship playground. 21+ after 5pm.
+    width: 700
+    height: 525
   - name: St. Elmo Brewing Company
     url: https://stelmobrewing.com/
-    photo: st-elmo-springdale.jpg
+    photo: st-elmo-springdale
     note: Children's play area, family-friendly taproom.
+    width: 800
+    height: 600
   - name: Littlefield's
     url: http://littlefieldsatx.com/
-    photo: littlefields.jpg
+    photo: littlefields
     note: Tacos and coffee with an enclosed turf play area for kids.
+    width: 659
+    height: 494
   - name: Lazarus Brewing Co. Airport Blvd.
     url: http://lazarusbrewing.com/
-    photo: lazarus-brewing.jpg
+    photo: lazarus-brewing
     note: Brewery and tacos with a teal pirate ship playground.
+    width: 647
+    height: 485
 - id: area-south-austin
   name: South Austin
   spots:
   - name: Bouldin Acres (Menchaca)
     url: https://www.bouldinacres.com/
-    photo: bouldin-menchaca.jpg
+    photo: bouldin-menchaca
     note: Second location with a wooden playground.
+    width: 731
+    height: 548
   - name: The Hive
     url: http://www.hiveaustin.com/
-    photo: the-hive.jpg
+    photo: the-hive
     note: Playground with a tall spiral slide.
+    width: 800
+    height: 600
   - name: Way South Food Truck Park
     url: https://www.waysouthfoodpark.com
-    photo: way-south-food-truck.jpg
+    photo: way-south-food-truck
     note: Food truck park with playground and shade sails.
+    width: 799
+    height: 599
   - name: Thicket Food Park
     url: http://www.thicketaustin.com/
-    photo: thicket-food-park.jpg
+    photo: thicket-food-park
     note: Food truck park with a playground.
+    width: 799
+    height: 599
   - name: Southpark Meadows
     url: http://www.shopsouthparkmeadows.com/
-    photo: southpark-meadows.jpg
+    photo: southpark-meadows
     note: Restaurants share a central playground, visible from patios.
+    width: 710
+    height: 533
   - name: Fast Friends Beer Company
     url: https://fastfriendsbeer.com/
-    photo: fast-friends-brewing.jpg
+    photo: fast-friends-brewing
     note: Brewery with a wooden barrel-tunnel playscape for kids.
+    width: 613
+    height: 460
   - name: Moontower Saloon
     url: https://moontowersaloon.com/
-    photo: moontower-saloon.jpg
+    photo: moontower-saloon
     note: Bouncy tree nets in the backyard.
+    width: 573
+    height: 430
   - name: Oasthouse Kitchen + Bar
     url: https://oasthouseaustin.com/
-    photo: oasthouse.jpg
+    photo: oasthouse
     note: Wooden playground on the patio.
+    width: 767
+    height: 575
   - name: St. Elmo Brewing Company
     url: https://stelmobrewing.com/
-    photo: st-elmo-south.jpg
+    photo: st-elmo-south
     note: Colorful fort play structure.
+    width: 800
+    height: 600
   - name: Easy Tiger
     url: https://www.easytigerusa.com/pages/south-lamar
-    photo: easy-tiger.jpg
+    photo: easy-tiger
     note: Turf play area with tunnels and blocks.
+    width: 797
+    height: 598
   - name: Hattie B's Hot Chicken
     url: https://hattieb.com
-    photo: hattie-bs.jpg
+    photo: hattie-bs
     note: Turf area with lawn games.
+    width: 800
+    height: 600
   - name: Waterloo Ice House
     url: https://www.waterlooicehouse.com/
-    photo: waterloo-escarpment.jpg
+    photo: waterloo-escarpment
     note: Large patio with kids' playscape.
+    width: 713
+    height: 535
   - name: Nomadic Outpost
     url: https://www.nomadicbeergarden.com/
-    photo: nomadic-outpost.jpg
+    photo: nomadic-outpost
     note: Wooden climbing structures with nets.
+    width: 648
+    height: 486
   - name: Flores Mexican Restaurant
     url: https://www.floresmexican.com/
-    photo: flores-mexican.jpg
+    photo: flores-mexican
     note: Playground with slides on turf.
+    width: 797
+    height: 598
   - name: Leona Botanical Cafe
     url: https://www.leonacafebar.com/
-    photo: leona-botanical.jpg
+    photo: leona-botanical
     note: Natural log climbing structures in a garden setting.
+    width: 800
+    height: 600
   - name: Doc's Backyard Grill
     url: https://www.eatdrinkdocs.com/
-    photo: docs-backyard.jpg
+    photo: docs-backyard
     note: Burgers and brews with a big kids playscape out back.
+    width: 577
+    height: 433
   - name: Rudy's Bar-B-Q (360)
     url: http://rudysbbq.com/location/detail/austin-360-tx
-    photo: rudys-360.jpg
+    photo: rudys-360
     note: BBQ with a wooden castle playground.
+    width: 800
+    height: 600
   - name: Hat Creek Burgers (West Lake Hills)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-burgers.jpg
+    photo: hat-creek-burgers
     note: Kid-friendly burgers with a playground.
+    width: 711
+    height: 533
 - id: area-dripping-springs
   name: Dripping Springs
   spots:
   - name: Dripping Springs Distilling
     url: http://www.drippingspringsdistilling.com/
-    photo: dripping-springs-distilling.jpg
+    photo: dripping-springs-distilling
     note: Distillery with a playground tucked among the oak trees.
+    width: 800
+    height: 600
   - name: Fitzhugh Brewing
     url: http://www.fitzhughbrewing.com/
-    photo: fitzhugh-brewing.jpg
+    photo: fitzhugh-brewing
     note: Huge playscape in a sprawling beer garden.
+    width: 600
+    height: 450
   - name: Ghost Note Brewing
     url: https://www.ghostnotebrewing.com/
-    photo: ghost-note-brewing.jpg
+    photo: ghost-note-brewing
     note: Treehouse playground on 5 acres.
+    width: 800
+    height: 600
   - name: Jester King Brewery
     url: https://jesterkingbrewery.com/
-    photo: jester-king.jpg
+    photo: jester-king
     note: Playground, open fields, and goats. Wood-fired pizza on site.
+    width: 484
+    height: 363
   - name: One Shot Distillery
     url: http://www.osdtx.com/
-    photo: one-shot-distillery.jpg
+    photo: one-shot-distillery
     note: Veteran-owned distillery and brewery with a playscape for the kids.
+    width: 532
+    height: 399
   - name: Vespa Rossa
     url: https://vesparossatx.com/
-    photo: vespa-rossa.jpg
+    photo: vespa-rossa
     note: Outdoor playground by the patio.
+    width: 710
+    height: 533
   - name: Suds Monkey
     url: https://sudsmonkeybrew.com/
-    photo: suds-monkey.jpg
+    photo: suds-monkey
     note: Backyard play area with pizza.
+    width: 640
+    height: 480
   - name: Hat Creek Burgers (Dripping Springs)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-burgers.jpg
+    photo: hat-creek-burgers
     note: Kid-friendly burgers with a playground.
+    width: 711
+    height: 533
 - id: area-lakeway-area
   name: Lakeway Area
   spots:
   - name: Farmand's Kitchen
     url: https://farmandskitchen.com/
-    photo: farmands-kitchen.jpg
+    photo: farmands-kitchen
     note: Family-friendly eatery with a playground and patio.
+    width: 543
+    height: 407
   - name: Fired Pizzas
     url: https://firedpizzas.com/
-    photo: fired-pizzas.jpg
+    photo: fired-pizzas
     note: Wooden playground with yellow slides.
+    width: 800
+    height: 600
   - name: Craig O's Pizza
     url: https://craigositalian.com/
-    photo: craig-os.jpg
+    photo: craig-os
     note: Fenced playground off the patio.
+    width: 583
+    height: 437
   - name: Sundancer Grill
     url: http://www.sundancergrill.com/
-    photo: sundancer-grill.jpg
+    photo: sundancer-grill
     note: Playground with lake views.
+    width: 800
+    height: 600
   - name: Winston's Coffee + Provisions
     url: https://winstonsatx.com/
-    photo: winston-coffee.jpg
+    photo: winston-coffee
     note: White and gray playground with slides.
+    width: 800
+    height: 600
   - name: Angel's Ice House
     url: https://angelsicehouse.com/
-    photo: angels-ice-house.jpg
+    photo: angels-ice-house
     note: Playground with slides under shade sails.
+    width: 800
+    height: 600
   - name: Hat Creek Burgers (Lakeway)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-lakeway.jpg
+    photo: hat-creek-lakeway
     note: Kid-friendly burgers with a playground.
+    width: 704
+    height: 528
 - id: area-more-areas
   name: More Areas
   spots:
   - name: Vista Brewing
     url: http://vistabrewingtx.com/
-    photo: vista-brewing.jpg
+    photo: vista-brewing
     note: Hill Country brewery with a treehouse playground among the oaks.
+    width: 720
+    height: 540
   - name: Progress Coffee + Beer
     url: http://progresscoffee.com/
-    photo: progress-coffee-buda.jpg
+    photo: progress-coffee-buda
     note: Playscape in the beer garden.
+    width: 720
+    height: 540
   - name: Cottonwood Creek Brewery
     url: https://www.cottonwoodcreekbrewery.com/
-    photo: cottonwood-creek.jpg
+    photo: cottonwood-creek
     note: Brewery with a full-size pirate ship playground and family-friendly patio.
+    width: 800
+    height: 600
   - name: Lucky Rabbit
     url: https://luckyrabbitbar.com/
-    photo: lucky-rabbit.jpg
+    photo: lucky-rabbit
     note: Loved for date nights and family outings alike.
+    width: 543
+    height: 407
   - name: Good Luck Grill
     url: http://goodluckgrill.com/
-    photo: good-luck-grill.jpg
+    photo: good-luck-grill
     note: Playscape off the sprawling patio.
+    width: 800
+    height: 600
   - name: Save The World Brewing Co
     url: http://stwbrewing.com/
-    photo: save-the-world-brewing.jpg
+    photo: save-the-world-brewing
     note: Brewery with a wooden tower playscape for kids.
+    width: 789
+    height: 592
   - name: The Playground at Niederwald
     url: https://www.playgroundniederwald.com/
-    photo: playground-niederwald.jpg
+    photo: playground-niederwald
     note: Free-entry playground with food trucks and a bar. South of Austin.
+    width: 792
+    height: 594
   - name: Roughhouse Brewing
     url: https://www.roughhousebrewing.com/
-    photo: roughhouse-brewing.jpg
+    photo: roughhouse-brewing
     note: Playground in the shady beer garden.
+    width: 800
+    height: 600
   - name: Bold Republic Brewing
     url: https://boldrepublicbrewing.com/
-    photo: bold-republic.jpg
+    photo: bold-republic
     note: Full commercial playground, kids eat free Sunday.
+    width: 800
+    height: 600
   - name: Hat Creek Burgers (Buda)
     url: https://hatcreekburgers.com/
-    photo: hat-creek-buda.jpg
+    photo: hat-creek-buda
     note: Kid-friendly burgers with a playground.
+    width: 705
+    height: 529

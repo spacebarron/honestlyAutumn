@@ -42,7 +42,7 @@ title: Media kit
       <div class="shell brand-section">
         <div class="brand-heading"><h3>Brand partners</h3><p>A selection of brands I’ve created with across parenting, travel, home, food, and everyday family life.</p></div>
         <div class="brand-wall" aria-label="Brands Autumn has worked with">{% for b in site.data.media_kit.brands %}
-            <a class="brand{% if b.class %} {{ b.class }}{% endif %}" href="{{ b.url }}" target="_blank" rel="noopener"><span class="logo-well"><img src="/images/brands/{{ b.logo }}" alt="{{ b.alt | escape }}"></span><span>{{ b.name | escape }}</span></a>{% endfor %}
+            <a class="brand{% if b.class %} {{ b.class }}{% endif %}" href="{{ b.url }}" target="_blank" rel="noopener"><span class="logo-well"><img src="/images/brands/{{ b.logo }}" alt="{{ b.alt | escape }}" width="{{ b.width }}" height="{{ b.height }}" loading="lazy" decoding="async"></span><span>{{ b.name | escape }}</span></a>{% endfor %}
           </div>
           <div class="contact">
           <div><h3>Have something that fits?</h3><p>For partnerships, campaign details, and availability, reach out to my manager, Stephanie Gutierrez at <a href="mailto:stephanie@honestlyautumn.com">stephanie@honestlyautumn.com</a>.</p></div>

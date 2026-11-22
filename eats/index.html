@@ -14,7 +14,7 @@ leaflet: true
 {% for area in site.data.eats.areas %}
         <h3 class="area-header" id="{{ area.id }}">{{ area.name }}</h3>{% for s in area.spots %}
         <article class="spot">
-          <img class="spot-photo" src="/images/austin/{{ s.photo }}" alt="{{ s.name | escape }}" loading="lazy">
+          <img class="spot-photo" src="/images/austin/{{ s.photo }}-800.webp" srcset="/images/austin/{{ s.photo }}-400.webp 400w, /images/austin/{{ s.photo }}-800.webp {{ s.width }}w" sizes="(min-width: 760px) 400px, 100vw" width="{{ s.width }}" height="{{ s.height }}" alt="{{ s.name | escape }}" loading="lazy" decoding="async">
           <h3><a href="{{ s.url | escape }}" target="_blank" rel="noopener">{{ s.name | escape }}</a></h3>
           <p class="spot-meta">{{ s.area_label | default: area.name | escape }}</p>
           <p>{{ s.note | escape }}</p>

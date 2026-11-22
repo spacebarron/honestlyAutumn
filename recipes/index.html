@@ -8,7 +8,7 @@ title: Recipes
         <div class="page-hero"><p class="kicker">A small corner for dinner</p><h2>The occasional family meal.</h2><p>Recipes are not the main event here, but when one gets a 10 out of 10 from my family, I’ll share it.</p></div>
         {% for x in site.data.recipes.recipes %}
         <article class="recipe">
-          <img src="/images/recipes/{{ x.photo }}" alt="{{ x.alt | escape }}" width="{{ x.width }}" height="{{ x.height }}" />
+          <img src="/images/recipes/{{ x.photo }}-800.webp" srcset="/images/recipes/{{ x.photo }}-400.webp 400w, /images/recipes/{{ x.photo }}-800.webp {{ x.width }}w" sizes="(min-width: 760px) 40vw, 100vw" alt="{{ x.alt | escape }}" width="{{ x.width }}" height="{{ x.height }}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async" />
           <div><p class="kicker">{{ x.kicker | escape }}</p><h3>{{ x.title | escape }}</h3><p>{{ x.blurb | escape }}</p><a class="button" href="{{ x.url | escape }}" target="_blank" rel="noopener noreferrer">Get the recipe <span aria-hidden="true">↗</span></a></div>
         </article>{% endfor %}
       </div>

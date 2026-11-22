@@ -81,78 +81,116 @@ metrics:
 brands:
 - name: PatPat TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7088040164504702251
-  logo: patpat.png
+  logo: patpat.webp
   alt: PatPat logo
+  width: 203
+  height: 57
 - name: Inglesina Reel
   url: https://www.instagram.com/reel/Cb2wrHEMWrg/
-  logo: inglesina.png
+  logo: inglesina.webp
   alt: Inglesina logo
+  width: 400
+  height: 116
 - name: MiaMily Reel
   url: https://www.instagram.com/reel/CkjZXXrvnHw/
-  logo: miamily.jpg
+  logo: miamily.webp
   alt: MiaMily logo
+  width: 128
+  height: 128
 - name: Beekeeper’s Naturals TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7283584467359288622
-  logo: beekeepers-naturals.png
+  logo: beekeepers-naturals.webp
   alt: Beekeeper's Naturals logo
   class: beekeepers
+  width: 283
+  height: 283
 - name: Sunflower Beach Resort Reel
   url: https://www.instagram.com/reel/DMGzMRZMy__/
-  logo: sunflower-beach-resort.jpg
+  logo: sunflower-beach-resort.webp
   alt: Sunflower Beach Resort logo
+  width: 400
+  height: 400
 - name: Dr. Noze Best Facebook Reel
   url: https://www.facebook.com/reel/1510587680153886
-  logo: dr-noze-best.jpg
+  logo: dr-noze-best.webp
   alt: Dr. Noze Best logo
+  width: 128
+  height: 128
 - name: Regalo Baby Reel
   url: https://www.instagram.com/reel/DfS1HI-shUs/
-  logo: regalo-baby.jpg
+  logo: regalo-baby.webp
   alt: Regalo Baby logo
+  width: 400
+  height: 400
 - name: Texas WIC Reel
   url: https://www.instagram.com/reel/CeT8yJipQOF/
-  logo: texas-wic.png
+  logo: texas-wic.webp
   alt: Texas WIC logo
+  width: 400
+  height: 164
 - name: Ornament Anchor Reel
   url: https://www.instagram.com/reel/DCUmeBFPL3Z/
-  logo: ornament-anchor.png
+  logo: ornament-anchor.webp
   alt: Ornament Anchor logo
+  width: 218
+  height: 126
 - name: Armor All Reel
   url: https://www.instagram.com/reel/CgkHVtwpoIw/
-  logo: armor-all.png
+  logo: armor-all.webp
   alt: Armor All logo
+  width: 295
+  height: 175
 - name: Chicco Reel
   url: https://www.instagram.com/reel/ClPo7M_PFeS/
-  logo: chicco.png
+  logo: chicco.webp
   alt: Chicco logo
+  width: 203
+  height: 114
 - name: Pull-Ups TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7335181775179664682
-  logo: pull-ups.png
+  logo: pull-ups.webp
   alt: Pull-Ups logo
+  width: 400
+  height: 173
 - name: Museum of Ice Cream Post
   url: https://www.instagram.com/p/Ci3OtDDuQmo/
-  logo: museum-of-ice-cream.png
+  logo: museum-of-ice-cream.webp
   alt: Museum of Ice Cream logo
+  width: 128
+  height: 128
 - name: Amazon Reel
   url: https://www.instagram.com/reel/CzZO9T6uKFi/
-  logo: amazon.jpg
+  logo: amazon.webp
   alt: Amazon logo
+  width: 128
+  height: 128
 - name: Pampers Reel
   url: https://www.instagram.com/reel/CnNatQyqXOF/
-  logo: pampers.jpg
+  logo: pampers.webp
   alt: Pampers logo
+  width: 128
+  height: 128
 - name: Newton Baby TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7211568332317674795
-  logo: newton-baby.jpg
+  logo: newton-baby.webp
   alt: Newton Baby logo
+  width: 128
+  height: 128
 - name: Country Crock Reel
   url: https://www.instagram.com/reel/CvXpejxJYYM/
-  logo: country-crock.png
+  logo: country-crock.webp
   alt: Country Crock logo
+  width: 400
+  height: 271
 - name: Bobbie Reel
   url: https://www.instagram.com/reel/CyBizIfupw9/
-  logo: bobbie.png
+  logo: bobbie.webp
   alt: Bobbie logo
+  width: 360
+  height: 128
 - name: Estée Lauder TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7134698826945842474
-  logo: estee-lauder.jpg
+  logo: estee-lauder.webp
   alt: Estée Lauder logo
+  width: 128
+  height: 128

@@ -1009,3 +1009,6 @@ a.tab-button { display: inline-block; text-align: center; text-decoration: none;
   color: #F6DCD2; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
 }
 .footer-nav a:hover, .footer-nav a:focus-visible { color: #EFC9BC; outline: none; }
+
+/* Photos now carry width and height (so the page doesn't jump); keep the 4:3 card shape. */
+.spot-photo { height: auto; }

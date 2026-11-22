@@ -1,0 +1,18 @@
+# Family stays, in the order shown. Numbers on the page come from this order.
+stays:
+- name: Hyatt Regency Hill Country Resort and Spa
+  place: San Antonio
+  url: https://www.hyatt.com/en-US/hotel/texas/hyatt-regency-hill-country-resort-and-spa/sanhc?offsiteActId=946
+  blurb: An easy family getaway with a huge water park, trails, s’mores, and plenty to do together without leaving the resort.
+- name: MSC Seascape
+  place: Caribbean cruise
+  url: https://www.msccruisesusa.com/ships/msc-seascape
+  blurb: A lively family cruise with kid-friendly attractions, entertainment, global dining, and plenty to explore together.
+- name: Omni Barton Creek Resort and Spa
+  place: Austin
+  url: https://www.omnihotels.com/hotels/austin-barton-creek
+  blurb: A close-to-home Hill Country stay with beautiful pools, spacious rooms, and scenic views just outside downtown Austin.
+- name: Sunflower Beach Resort
+  place: Port Aransas
+  url: http://sunflowerbeach.com/
+  blurb: A beach trip that worked for our family of five, with roomy rentals, pools, and a golf-cart-friendly boardwalk straight to the sand.

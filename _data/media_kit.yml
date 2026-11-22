@@ -1,0 +1,158 @@
+# Media kit numbers and brand partners. One place for each number.
+# Numbers mirror the collab repo data/media-kit.md. Never add rates, deal terms or invented stats.
+as_of: November 2026
+combined:
+  display: 1.5M
+  label: combined following
+  spoken: 1.5 million total followers across platforms
+  source: Muse's records (collab data/media-kit.md)
+  date: 2026-10
+platforms:
+- name: Instagram
+  icon: instagram
+  handle: '@honestlyautumn_'
+  url: https://www.instagram.com/honestlyautumn_/
+  display: 625K
+  unit: followers
+  spoken: 629 thousand
+  source: Instagram in-app, actual 628K; Autumn asked to display 625K
+  date: '2026-10-11'
+- name: TikTok
+  icon: tiktok
+  handle: '@honestlyautumn'
+  url: https://www.tiktok.com/@honestlyautumn
+  display: 540K
+  unit: followers
+  spoken: 540 thousand
+  source: Muse's records (collab data/media-kit.md)
+  date: 2026-10
+- name: Facebook
+  icon: facebook
+  handle: '@honestlyautumnb'
+  url: https://www.facebook.com/honestlyautumnb
+  display: 255K
+  unit: followers
+  spoken: 255 thousand
+  source: Muse's records (collab data/media-kit.md)
+  date: 2026-10
+- name: YouTube
+  icon: youtube
+  handle: '@honestlyautumn'
+  url: https://www.youtube.com/@honestlyautumn
+  display: 65K
+  unit: subscribers
+  spoken: 65 thousand
+  source: Muse's records (collab data/media-kit.md)
+  date: 2026-10
+- name: Pinterest
+  icon: pinterest
+  handle: '@honestlyautumn'
+  url: https://pin.it/6fEUy4BZN
+  display: 14K
+  unit: followers
+  spoken: 14 thousand
+  source: Muse's records (collab data/media-kit.md)
+  date: 2026-10
+metrics:
+- value: 90%
+  label: women followers
+  source: Shared Brief and media kit records
+  date: '2026-11-21'
+- value: 76%
+  label: aged 25–44
+  source: Live site, Nov 12 commit; source to confirm
+  date: to confirm
+- value: 5.5M
+  label: viewers in the last 90 days
+  source: Live site, Nov 12 commit; source to confirm
+  date: to confirm
+- value: 15.5M
+  label: content views in the last 90 days across Facebook and Instagram
+  source: Live site, Nov 12 commit; source to confirm
+  date: to confirm
+- value: 225K
+  label: average views per Reel in the last 90 days
+  source: Live site, Nov 12 commit; source to confirm
+  date: to confirm
+- value: 13%
+  label: Amazon conversion rate, Nov 2026
+  source: Live site, Nov 12 commit (earlier figure)
+  date: '2026-11-12'
+brands:
+- name: PatPat TikTok
+  url: https://www.tiktok.com/@honestlyautumn/video/7088040164504702251
+  logo: patpat.png
+  alt: PatPat logo
+- name: Inglesina Reel
+  url: https://www.instagram.com/reel/Cb2wrHEMWrg/
+  logo: inglesina.png
+  alt: Inglesina logo
+- name: MiaMily Reel
+  url: https://www.instagram.com/reel/CkjZXXrvnHw/
+  logo: miamily.jpg
+  alt: MiaMily logo
+- name: Beekeeper’s Naturals TikTok
+  url: https://www.tiktok.com/@honestlyautumn/video/7283584467359288622
+  logo: beekeepers-naturals.png
+  alt: Beekeeper's Naturals logo
+  class: beekeepers
+- name: Sunflower Beach Resort Reel
+  url: https://www.instagram.com/reel/DMGzMRZMy__/
+  logo: sunflower-beach-resort.jpg
+  alt: Sunflower Beach Resort logo
+- name: Dr. Noze Best Facebook Reel
+  url: https://www.facebook.com/reel/1510587680153886
+  logo: dr-noze-best.jpg
+  alt: Dr. Noze Best logo
+- name: Regalo Baby Reel
+  url: https://www.instagram.com/reel/DfS1HI-shUs/
+  logo: regalo-baby.jpg
+  alt: Regalo Baby logo
+- name: Texas WIC Reel
+  url: https://www.instagram.com/reel/CeT8yJipQOF/
+  logo: texas-wic.png
+  alt: Texas WIC logo
+- name: Ornament Anchor Reel
+  url: https://www.instagram.com/reel/DCUmeBFPL3Z/
+  logo: ornament-anchor.png
+  alt: Ornament Anchor logo
+- name: Armor All Reel
+  url: https://www.instagram.com/reel/CgkHVtwpoIw/
+  logo: armor-all.png
+  alt: Armor All logo
+- name: Chicco Reel
+  url: https://www.instagram.com/reel/ClPo7M_PFeS/
+  logo: chicco.png
+  alt: Chicco logo
+- name: Pull-Ups TikTok
+  url: https://www.tiktok.com/@honestlyautumn/video/7335181775179664682
+  logo: pull-ups.png
+  alt: Pull-Ups logo
+- name: Museum of Ice Cream Post
+  url: https://www.instagram.com/p/Ci3OtDDuQmo/
+  logo: museum-of-ice-cream.png
+  alt: Museum of Ice Cream logo
+- name: Amazon Reel
+  url: https://www.instagram.com/reel/CzZO9T6uKFi/
+  logo: amazon.jpg
+  alt: Amazon logo
+- name: Pampers Reel
+  url: https://www.instagram.com/reel/CnNatQyqXOF/
+  logo: pampers.jpg
+  alt: Pampers logo
+- name: Newton Baby TikTok
+  url: https://www.tiktok.com/@honestlyautumn/video/7211568332317674795
+  logo: newton-baby.jpg
+  alt: Newton Baby logo
+- name: Country Crock Reel
+  url: https://www.instagram.com/reel/CvXpejxJYYM/
+  logo: country-crock.png
+  alt: Country Crock logo
+- name: Bobbie Reel
+  url: https://www.instagram.com/reel/CyBizIfupw9/
+  logo: bobbie.png
+  alt: Bobbie logo
+- name: Estée Lauder TikTok
+  url: https://www.tiktok.com/@honestlyautumn/video/7134698826945842474
+  logo: estee-lauder.jpg
+  alt: Estée Lauder logo

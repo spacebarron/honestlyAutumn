@@ -1,0 +1,5 @@
+{% for p in site.data.media_kit.platforms %}
+              <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ p.name }}, {{ p.handle }}, {{ p.spoken }} {{ p.unit }}">
+                {% include icons/{{ p.icon }}.svg %}
+                <span class="social-name">{{ p.handle }}</span><span class="social-count">{{ p.display }} {{ p.unit }}</span>
+              </a>{% endfor %}

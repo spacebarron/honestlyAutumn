@@ -74,10 +74,10 @@ metrics:
   label: average views per Reel in the last 90 days
   source: Live site, Nov 12 commit; source to confirm
   date: to confirm
-- value: 13%
+- value: 15.97%
   label: Amazon conversion rate, Nov 2026
-  source: Live site, Nov 12 commit (earlier figure)
-  date: '2026-11-12'
+  source: Collab data/media-kit.md, latest dated figure
+  date: '2026-11-13'
 brands:
 - name: PatPat TikTok
   url: https://www.tiktok.com/@honestlyautumn/video/7088040164504702251

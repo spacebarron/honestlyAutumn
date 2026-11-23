@@ -1012,3 +1012,9 @@ a.tab-button { display: inline-block; text-align: center; text-decoration: none;
 
 /* Photos now carry width and height (so the page doesn't jump); keep the 4:3 card shape. */
 .spot-photo { height: auto; }
+
+/* Eats on a computer: cards sit in a grid instead of stretching full width. Phones keep one card per row. */
+@media (min-width: 760px) {
+  .spot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 34px 32px; margin-bottom: 18px; }
+  .spot-grid .spot { margin: 0; }
+}

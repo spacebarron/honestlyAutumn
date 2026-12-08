@@ -1021,3 +1021,5 @@ a.tab-button { display: inline-block; text-align: center; text-decoration: none;
 
     /* Show where a main link goes, e.g. the Music Together link on the home page. */
     .main-link .link-url { display: block; margin-top: 6px; color: var(--coral-dark); font-weight: 700; letter-spacing: .02em; }
+    .link-note { margin: 10px 2px 0; color: var(--muted); font-size: .72rem; text-align: center; }
+    .main-link strong sup { margin-left: 1px; font-size: .45em; line-height: 0; vertical-align: super; }
